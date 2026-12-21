@@ -1,4 +1,4 @@
-# 云跃 / yunyue
+# 自动 / automatic
 
 Python 项目：通过 AdsPower 与 Playwright 处理 Facebook 业务审批、账单绑卡以及银行卡尾号核对。
 
